@@ -1,10 +1,10 @@
 # lai
 
 ## Description
-Project lai
+Placeholder project `lai`.
 
 ## Goals
-- [ ] Add project goals
+- [ ] TBD
 
 ## Progress
 - [ ] Initial setup
